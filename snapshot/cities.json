@@ -6,28 +6,8 @@
     "country": "US",
     "lat": 32.7767,
     "lng": -96.797,
-    "venueCount": 57,
+    "venueCount": 67,
     "url": "https://nabarfinder.com/city/dallas-tx/"
-  },
-  {
-    "slug": "miami-fl",
-    "name": "Miami",
-    "state": "FL",
-    "country": "US",
-    "lat": 25.7617,
-    "lng": -80.1918,
-    "venueCount": 49,
-    "url": "https://nabarfinder.com/city/miami-fl/"
-  },
-  {
-    "slug": "singapore-sg",
-    "name": "Singapore",
-    "state": "Singapore",
-    "country": "SG",
-    "lat": 1.3521,
-    "lng": 103.8198,
-    "venueCount": 47,
-    "url": "https://nabarfinder.com/city/singapore-sg/"
   },
   {
     "slug": "denver-co",
@@ -36,18 +16,28 @@
     "country": "US",
     "lat": 39.7392,
     "lng": -104.9903,
-    "venueCount": 45,
+    "venueCount": 53,
     "url": "https://nabarfinder.com/city/denver-co/"
   },
   {
-    "slug": "houston-tx",
-    "name": "Houston",
-    "state": "TX",
+    "slug": "singapore-sg",
+    "name": "Singapore",
+    "state": "Singapore",
+    "country": "SG",
+    "lat": 1.3521,
+    "lng": 103.8198,
+    "venueCount": 51,
+    "url": "https://nabarfinder.com/city/singapore-sg/"
+  },
+  {
+    "slug": "miami-fl",
+    "name": "Miami",
+    "state": "FL",
     "country": "US",
-    "lat": 29.7604,
-    "lng": -95.3698,
-    "venueCount": 41,
-    "url": "https://nabarfinder.com/city/houston-tx/"
+    "lat": 25.7617,
+    "lng": -80.1918,
+    "venueCount": 48,
+    "url": "https://nabarfinder.com/city/miami-fl/"
   },
   {
     "slug": "boston-ma",
@@ -58,6 +48,16 @@
     "lng": -71.0589,
     "venueCount": 40,
     "url": "https://nabarfinder.com/city/boston-ma/"
+  },
+  {
+    "slug": "houston-tx",
+    "name": "Houston",
+    "state": "TX",
+    "country": "US",
+    "lat": 29.7604,
+    "lng": -95.3698,
+    "venueCount": 40,
+    "url": "https://nabarfinder.com/city/houston-tx/"
   },
   {
     "slug": "minneapolis-mn",
@@ -110,6 +110,26 @@
     "url": "https://nabarfinder.com/city/atlanta-ga/"
   },
   {
+    "slug": "los-angeles-ca",
+    "name": "Los Angeles",
+    "state": "CA",
+    "country": "US",
+    "lat": 34.0522,
+    "lng": -118.2437,
+    "venueCount": 34,
+    "url": "https://nabarfinder.com/city/los-angeles-ca/"
+  },
+  {
+    "slug": "tampa-fl",
+    "name": "Tampa",
+    "state": "FL",
+    "country": "US",
+    "lat": 27.9506,
+    "lng": -82.4572,
+    "venueCount": 34,
+    "url": "https://nabarfinder.com/city/tampa-fl/"
+  },
+  {
     "slug": "melbourne-au",
     "name": "Melbourne",
     "state": "Victoria",
@@ -120,36 +140,6 @@
     "url": "https://nabarfinder.com/city/melbourne-au/"
   },
   {
-    "slug": "los-angeles-ca",
-    "name": "Los Angeles",
-    "state": "CA",
-    "country": "US",
-    "lat": 34.0522,
-    "lng": -118.2437,
-    "venueCount": 32,
-    "url": "https://nabarfinder.com/city/los-angeles-ca/"
-  },
-  {
-    "slug": "san-diego-ca",
-    "name": "San Diego",
-    "state": "CA",
-    "country": "US",
-    "lat": 32.7157,
-    "lng": -117.1611,
-    "venueCount": 32,
-    "url": "https://nabarfinder.com/city/san-diego-ca/"
-  },
-  {
-    "slug": "tampa-fl",
-    "name": "Tampa",
-    "state": "FL",
-    "country": "US",
-    "lat": 27.9506,
-    "lng": -82.4572,
-    "venueCount": 32,
-    "url": "https://nabarfinder.com/city/tampa-fl/"
-  },
-  {
     "slug": "london-uk",
     "name": "London",
     "state": "England",
@@ -158,6 +148,16 @@
     "lng": -0.1278,
     "venueCount": 31,
     "url": "https://nabarfinder.com/city/london-uk/"
+  },
+  {
+    "slug": "san-diego-ca",
+    "name": "San Diego",
+    "state": "CA",
+    "country": "US",
+    "lat": 32.7157,
+    "lng": -117.1611,
+    "venueCount": 31,
+    "url": "https://nabarfinder.com/city/san-diego-ca/"
   },
   {
     "slug": "new-york-ny",
@@ -190,23 +190,13 @@
     "url": "https://nabarfinder.com/city/manchester-uk/"
   },
   {
-    "slug": "orlando-fl",
-    "name": "Orlando",
-    "state": "FL",
-    "country": "US",
-    "lat": 28.5384,
-    "lng": -81.3789,
-    "venueCount": 28,
-    "url": "https://nabarfinder.com/city/orlando-fl/"
-  },
-  {
     "slug": "phoenix-az",
     "name": "Phoenix",
     "state": "AZ",
     "country": "US",
     "lat": 33.4484,
     "lng": -112.074,
-    "venueCount": 28,
+    "venueCount": 29,
     "url": "https://nabarfinder.com/city/phoenix-az/"
   },
   {
@@ -220,13 +210,23 @@
     "url": "https://nabarfinder.com/city/austin-tx/"
   },
   {
+    "slug": "orlando-fl",
+    "name": "Orlando",
+    "state": "FL",
+    "country": "US",
+    "lat": 28.5384,
+    "lng": -81.3789,
+    "venueCount": 27,
+    "url": "https://nabarfinder.com/city/orlando-fl/"
+  },
+  {
     "slug": "nashville-tn",
     "name": "Nashville",
     "state": "TN",
     "country": "US",
     "lat": 36.1627,
     "lng": -86.7816,
-    "venueCount": 27,
+    "venueCount": 26,
     "url": "https://nabarfinder.com/city/nashville-tn/"
   },
   {
@@ -260,16 +260,6 @@
     "url": "https://nabarfinder.com/city/washington-dc/"
   },
   {
-    "slug": "cleveland-oh",
-    "name": "Cleveland",
-    "state": "OH",
-    "country": "US",
-    "lat": 41.4993,
-    "lng": -81.6944,
-    "venueCount": 22,
-    "url": "https://nabarfinder.com/city/cleveland-oh/"
-  },
-  {
     "slug": "raleigh-durham-nc",
     "name": "Raleigh-Durham",
     "state": "NC",
@@ -288,6 +278,16 @@
     "lng": -122.3321,
     "venueCount": 22,
     "url": "https://nabarfinder.com/city/seattle-wa/"
+  },
+  {
+    "slug": "cleveland-oh",
+    "name": "Cleveland",
+    "state": "OH",
+    "country": "US",
+    "lat": 41.4993,
+    "lng": -81.6944,
+    "venueCount": 21,
+    "url": "https://nabarfinder.com/city/cleveland-oh/"
   },
   {
     "slug": "st-louis-mo",
@@ -310,16 +310,6 @@
     "url": "https://nabarfinder.com/city/asheville-nc/"
   },
   {
-    "slug": "charleston-sc",
-    "name": "Charleston",
-    "state": "SC",
-    "country": "US",
-    "lat": 32.7765,
-    "lng": -79.9311,
-    "venueCount": 20,
-    "url": "https://nabarfinder.com/city/charleston-sc/"
-  },
-  {
     "slug": "charlotte-nc",
     "name": "Charlotte",
     "state": "NC",
@@ -338,6 +328,16 @@
     "lng": -84.512,
     "venueCount": 20,
     "url": "https://nabarfinder.com/city/cincinnati-oh/"
+  },
+  {
+    "slug": "detroit-mi",
+    "name": "Detroit",
+    "state": "MI",
+    "country": "US",
+    "lat": 42.3314,
+    "lng": -83.0458,
+    "venueCount": 20,
+    "url": "https://nabarfinder.com/city/detroit-mi/"
   },
   {
     "slug": "grand-rapids-mi",
@@ -370,16 +370,6 @@
     "url": "https://nabarfinder.com/city/kansas-city-mo/"
   },
   {
-    "slug": "milwaukee-wi",
-    "name": "Milwaukee",
-    "state": "WI",
-    "country": "US",
-    "lat": 43.0389,
-    "lng": -87.9065,
-    "venueCount": 20,
-    "url": "https://nabarfinder.com/city/milwaukee-wi/"
-  },
-  {
     "slug": "pittsburgh-pa",
     "name": "Pittsburgh",
     "state": "PA",
@@ -390,16 +380,6 @@
     "url": "https://nabarfinder.com/city/pittsburgh-pa/"
   },
   {
-    "slug": "salt-lake-city-ut",
-    "name": "Salt Lake City",
-    "state": "UT",
-    "country": "US",
-    "lat": 40.7608,
-    "lng": -111.891,
-    "venueCount": 20,
-    "url": "https://nabarfinder.com/city/salt-lake-city-ut/"
-  },
-  {
     "slug": "baltimore-md",
     "name": "Baltimore",
     "state": "MD",
@@ -408,6 +388,16 @@
     "lng": -76.6122,
     "venueCount": 19,
     "url": "https://nabarfinder.com/city/baltimore-md/"
+  },
+  {
+    "slug": "charleston-sc",
+    "name": "Charleston",
+    "state": "SC",
+    "country": "US",
+    "lat": 32.7765,
+    "lng": -79.9311,
+    "venueCount": 19,
+    "url": "https://nabarfinder.com/city/charleston-sc/"
   },
   {
     "slug": "columbus-oh",
@@ -440,14 +430,24 @@
     "url": "https://nabarfinder.com/city/louisville-ky/"
   },
   {
-    "slug": "detroit-mi",
-    "name": "Detroit",
-    "state": "MI",
+    "slug": "milwaukee-wi",
+    "name": "Milwaukee",
+    "state": "WI",
     "country": "US",
-    "lat": 42.3314,
-    "lng": -83.0458,
-    "venueCount": 18,
-    "url": "https://nabarfinder.com/city/detroit-mi/"
+    "lat": 43.0389,
+    "lng": -87.9065,
+    "venueCount": 19,
+    "url": "https://nabarfinder.com/city/milwaukee-wi/"
+  },
+  {
+    "slug": "salt-lake-city-ut",
+    "name": "Salt Lake City",
+    "state": "UT",
+    "country": "US",
+    "lat": 40.7608,
+    "lng": -111.891,
+    "venueCount": 19,
+    "url": "https://nabarfinder.com/city/salt-lake-city-ut/"
   },
   {
     "slug": "new-orleans-la",
@@ -500,16 +500,6 @@
     "url": "https://nabarfinder.com/city/san-antonio-tx/"
   },
   {
-    "slug": "albuquerque-nm",
-    "name": "Albuquerque",
-    "state": "NM",
-    "country": "US",
-    "lat": 35.0844,
-    "lng": -106.6504,
-    "venueCount": 13,
-    "url": "https://nabarfinder.com/city/albuquerque-nm/"
-  },
-  {
     "slug": "boise-id",
     "name": "Boise",
     "state": "ID",
@@ -518,6 +508,26 @@
     "lng": -116.2023,
     "venueCount": 13,
     "url": "https://nabarfinder.com/city/boise-id/"
+  },
+  {
+    "slug": "chattanooga-tn",
+    "name": "Chattanooga",
+    "state": "TN",
+    "country": "US",
+    "lat": 35.0456,
+    "lng": -85.3097,
+    "venueCount": 13,
+    "url": "https://nabarfinder.com/city/chattanooga-tn/"
+  },
+  {
+    "slug": "albuquerque-nm",
+    "name": "Albuquerque",
+    "state": "NM",
+    "country": "US",
+    "lat": 35.0844,
+    "lng": -106.6504,
+    "venueCount": 12,
+    "url": "https://nabarfinder.com/city/albuquerque-nm/"
   },
   {
     "slug": "burlington-vt",
@@ -530,24 +540,14 @@
     "url": "https://nabarfinder.com/city/burlington-vt/"
   },
   {
-    "slug": "chattanooga-tn",
-    "name": "Chattanooga",
-    "state": "TN",
+    "slug": "davie-fl",
+    "name": "Davie",
+    "state": "FL",
     "country": "US",
-    "lat": 35.0456,
-    "lng": -85.3097,
+    "lat": 26.0744,
+    "lng": -80.2569,
     "venueCount": 12,
-    "url": "https://nabarfinder.com/city/chattanooga-tn/"
-  },
-  {
-    "slug": "providence-ri",
-    "name": "Providence",
-    "state": "RI",
-    "country": "US",
-    "lat": 41.824,
-    "lng": -71.4128,
-    "venueCount": 12,
-    "url": "https://nabarfinder.com/city/providence-ri/"
+    "url": "https://nabarfinder.com/city/davie-fl/"
   },
   {
     "slug": "savannah-ga",
@@ -558,6 +558,16 @@
     "lng": -81.0912,
     "venueCount": 12,
     "url": "https://nabarfinder.com/city/savannah-ga/"
+  },
+  {
+    "slug": "providence-ri",
+    "name": "Providence",
+    "state": "RI",
+    "country": "US",
+    "lat": 41.824,
+    "lng": -71.4128,
+    "venueCount": 11,
+    "url": "https://nabarfinder.com/city/providence-ri/"
   },
   {
     "slug": "richmond-va",
@@ -630,16 +640,6 @@
     "url": "https://nabarfinder.com/city/omaha-ne/"
   },
   {
-    "slug": "spokane-wa",
-    "name": "Spokane",
-    "state": "WA",
-    "country": "US",
-    "lat": 47.6588,
-    "lng": -117.426,
-    "venueCount": 10,
-    "url": "https://nabarfinder.com/city/spokane-wa/"
-  },
-  {
     "slug": "portland-me",
     "name": "Portland",
     "state": "ME",
@@ -650,14 +650,14 @@
     "url": "https://nabarfinder.com/city/portland-me/"
   },
   {
-    "slug": "davie-fl",
-    "name": "Davie",
-    "state": "FL",
+    "slug": "spokane-wa",
+    "name": "Spokane",
+    "state": "WA",
     "country": "US",
-    "lat": 26.0744,
-    "lng": -80.2569,
-    "venueCount": 8,
-    "url": "https://nabarfinder.com/city/davie-fl/"
+    "lat": 47.6588,
+    "lng": -117.426,
+    "venueCount": 9,
+    "url": "https://nabarfinder.com/city/spokane-wa/"
   },
   {
     "slug": "easthampton-ma",
